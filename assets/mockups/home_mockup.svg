@@ -1,0 +1,143 @@
+<svg width="375" height="812" viewBox="0 0 375 812" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <!-- Background -->
+    <rect width="375" height="812" fill="#050510"/>
+    <rect width="375" height="812" fill="url(#bg-gradient)"/>
+    
+    <!-- Tech Grid Background -->
+    <path d="M0 0H375V812H0V0Z" fill="url(#grid-pattern)" opacity="0.15"/>
+    
+    <!-- Decorative Circles -->
+    <circle cx="187.5" cy="300" r="180" stroke="url(#circle-grad)" stroke-width="1" opacity="0.3" stroke-dasharray="10 5"/>
+    <circle cx="187.5" cy="300" r="160" stroke="#BC13FE" stroke-width="0.5" opacity="0.2"/>
+
+    <!-- Status Bar -->
+    <g transform="translate(20, 15)">
+        <rect width="335" height="36" rx="18" fill="rgba(20, 20, 40, 0.8)" stroke="rgba(255,255,255,0.1)"/>
+        <circle cx="20" cy="18" r="4" fill="#00F3FF">
+            <animate attributeName="opacity" values="1;0.5;1" dur="2s" repeatCount="indefinite"/>
+        </circle>
+        <text x="35" y="22" fill="#fff" font-family="sans-serif" font-size="12" font-weight="bold">SilverWolf</text>
+        <rect x="250" y="8" width="70" height="20" rx="10" fill="rgba(188, 19, 254, 0.2)"/>
+        <text x="285" y="22" text-anchor="middle" fill="#BC13FE" font-family="sans-serif" font-size="10" font-weight="bold">Lv.42 传说</text>
+    </g>
+
+    <!-- Avatar Area -->
+    <g transform="translate(0, 100)">
+        <!-- Holographic Aura -->
+        <ellipse cx="187.5" cy="380" rx="120" ry="20" fill="url(#aura-gradient)" opacity="0.4"/>
+        
+        <!-- Avatar Image Placeholder -->
+        <image x="37.5" y="50" width="300" height="400" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==" opacity="0.8"/>
+        
+        <!-- Tech Frame around Avatar -->
+        <path d="M87.5 50 H287.5 M87.5 450 H287.5" stroke="#00F3FF" stroke-width="1" opacity="0.5"/>
+        <path d="M87.5 50 V100 M287.5 50 V100 M87.5 450 V400 M287.5 450 V400" stroke="#00F3FF" stroke-width="1" opacity="0.5"/>
+        
+        <text x="187.5" y="250" text-anchor="middle" fill="#00F3FF" font-family="sans-serif" font-size="24" opacity="0.8" letter-spacing="4">LIVE2D 模型</text>
+        <text x="187.5" y="270" text-anchor="middle" fill="#fff" font-family="sans-serif" font-size="10" opacity="0.5">系统同步率 85%</text>
+    </g>
+
+    <!-- HUD / Stats Panel -->
+    <g transform="translate(20, 500)">
+        <!-- Glass Panel -->
+        <path d="M0 10 L10 0 H325 L335 10 V140 L325 150 H10 L0 140 V10Z" fill="rgba(20, 20, 30, 0.8)" stroke="url(#border-grad)" stroke-width="1"/>
+        
+        <!-- Header -->
+        <rect x="10" y="15" width="4" height="15" fill="#00F3FF"/>
+        <text x="20" y="28" fill="#fff" font-family="sans-serif" font-size="14" font-weight="bold" letter-spacing="1">角色数据 // DATA</text>
+        
+        <!-- Stats Grid -->
+        <g transform="translate(20, 50)">
+            <!-- Race -->
+            <text x="0" y="10" fill="#A0A0C0" font-size="10">种族 / RACE</text>
+            <text x="0" y="30" fill="#fff" font-size="14">赛博天使</text>
+            <rect x="0" y="38" width="80" height="2" fill="#333"/>
+            <rect x="0" y="38" width="60" height="2" fill="#00F3FF"/>
+            
+            <!-- Class -->
+            <text x="120" y="10" fill="#A0A0C0" font-size="10">职业 / CLASS</text>
+            <text x="120" y="30" fill="#fff" font-size="14">网络骇客</text>
+            <rect x="120" y="38" width="80" height="2" fill="#333"/>
+            <rect x="120" y="38" width="70" height="2" fill="#BC13FE"/>
+            
+            <!-- Radar Chart Mini -->
+            <g transform="translate(240, 20)">
+                <circle cx="30" cy="30" r="25" stroke="#555" stroke-width="1" fill="none"/>
+                <path d="M30 5 L55 30 L30 55 L5 30 Z" stroke="#555" stroke-width="1" opacity="0.5"/>
+                <path d="M30 10 L50 30 L30 50 L15 30 Z" fill="rgba(0, 243, 255, 0.3)" stroke="#00F3FF" stroke-width="1"/>
+            </g>
+        </g>
+        
+        <!-- Bottom Ticker -->
+        <text x="20" y="130" fill="#555" font-size="8" font-family="monospace">ID: 894-239-110 | SERVER: SECTOR-7 | PING: 12ms</text>
+    </g>
+
+    <!-- Floating Action Button (Menu) -->
+    <g transform="translate(300, 660)">
+        <circle cx="30" cy="30" r="25" fill="url(#btn-grad)" filter="url(#glow)"/>
+        <text x="30" y="35" text-anchor="middle" fill="#fff" font-size="24">+</text>
+    </g>
+
+    <!-- Bottom Nav -->
+    <g transform="translate(0, 732)">
+        <path d="M0 20C0 9 9 0 20 0H355C366 0 375 9 375 20V80H0V20Z" fill="rgba(10, 10, 20, 0.95)" backdrop-filter="blur(10px)"/>
+        <line x1="0" y1="0" x2="375" y2="0" stroke="rgba(255,255,255,0.1)"/>
+        
+        <!-- Nav Items with Labels -->
+        <g transform="translate(35, 15)">
+            <text x="20" y="25" text-anchor="middle" fill="#00F3FF" font-size="20">⌂</text>
+            <text x="20" y="45" text-anchor="middle" fill="#00F3FF" font-size="8">主页</text>
+            <circle cx="20" cy="55" r="2" fill="#00F3FF"/>
+        </g>
+        
+        <g transform="translate(108, 15)">
+            <text x="20" y="25" text-anchor="middle" fill="#555" font-size="20">⌬</text>
+            <text x="20" y="45" text-anchor="middle" fill="#555" font-size="8">领域</text>
+        </g>
+        
+        <g transform="translate(181, 15)">
+            <text x="20" y="25" text-anchor="middle" fill="#555" font-size="20">∞</text>
+            <text x="20" y="45" text-anchor="middle" fill="#555" font-size="8">共鸣</text>
+        </g>
+        
+        <g transform="translate(254, 15)">
+            <text x="20" y="25" text-anchor="middle" fill="#555" font-size="20">¥</text>
+            <text x="20" y="45" text-anchor="middle" fill="#555" font-size="8">交易</text>
+        </g>
+        
+        <g transform="translate(327, 15)">
+            <text x="10" y="25" text-anchor="middle" fill="#555" font-size="20">👤</text>
+            <text x="10" y="45" text-anchor="middle" fill="#555" font-size="8">档案</text>
+        </g>
+    </g>
+
+    <defs>
+        <linearGradient id="bg-gradient" x1="187.5" y1="0" x2="187.5" y2="812" gradientUnits="userSpaceOnUse">
+            <stop stop-color="#050510"/>
+            <stop offset="1" stop-color="#0A0A20"/>
+        </linearGradient>
+        <linearGradient id="circle-grad" x1="0" y1="0" x2="375" y2="812" gradientUnits="userSpaceOnUse">
+            <stop stop-color="#00F3FF"/>
+            <stop offset="1" stop-color="#BC13FE"/>
+        </linearGradient>
+        <linearGradient id="border-grad" x1="0" y1="0" x2="335" y2="150" gradientUnits="userSpaceOnUse">
+            <stop stop-color="#00F3FF"/>
+            <stop offset="1" stop-color="#BC13FE"/>
+        </linearGradient>
+        <linearGradient id="btn-grad" x1="0" y1="0" x2="60" y2="60" gradientUnits="userSpaceOnUse">
+            <stop stop-color="#00F3FF"/>
+            <stop offset="1" stop-color="#0066FF"/>
+        </linearGradient>
+        <radialGradient id="aura-gradient" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(187.5 380) rotate(90) scale(20 120)">
+            <stop stop-color="#00F3FF"/>
+            <stop offset="1" stop-color="#00F3FF" stop-opacity="0"/>
+        </radialGradient>
+        <pattern id="grid-pattern" x="0" y="0" width="40" height="40" patternUnits="userSpaceOnUse">
+            <path d="M40 0H0V40" fill="none" stroke="#00F3FF" stroke-opacity="0.1"/>
+        </pattern>
+        <filter id="glow" x="-10" y="-10" width="80" height="80" filterUnits="userSpaceOnUse">
+            <feGaussianBlur stdDeviation="5" result="blur"/>
+            <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+        </filter>
+    </defs>
+</svg>

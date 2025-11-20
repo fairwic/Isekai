@@ -1,0 +1,115 @@
+<svg width="375" height="812" viewBox="0 0 375 812" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <!-- Background -->
+    <rect width="375" height="812" fill="#050510"/>
+    <rect width="375" height="812" fill="url(#bg-gradient)"/>
+    
+    <!-- Main Artwork (Immersive) -->
+    <g transform="translate(0, 0)">
+        <rect width="375" height="500" fill="#111"/>
+        <rect width="375" height="500" fill="url(#art-grad)" opacity="0.8"/>
+        
+        <!-- Art Placeholder -->
+        <circle cx="187.5" cy="250" r="120" fill="url(#circle-grad)"/>
+        <path d="M187.5 150 L250 300 L125 300 Z" fill="#fff" opacity="0.2"/>
+        
+        <!-- Overlay Gradient -->
+        <rect y="300" width="375" height="200" fill="url(#fade-up)"/>
+    </g>
+
+    <!-- Top Bar (Floating) -->
+    <g transform="translate(20, 50)">
+        <circle cx="20" cy="20" r="20" fill="rgba(0,0,0,0.5)"/>
+        <text x="20" y="25" text-anchor="middle" fill="#fff" font-size="18">←</text>
+        
+        <g transform="translate(280, 0)">
+            <circle cx="20" cy="20" r="20" fill="rgba(0,0,0,0.5)"/>
+            <text x="20" y="25" text-anchor="middle" fill="#fff" font-size="18">⋮</text>
+        </g>
+    </g>
+
+    <!-- Art Info Card (Sliding Up) -->
+    <g transform="translate(0, 450)">
+        <path d="M0 30 C0 15 15 0 30 0 H345 C360 0 375 15 375 30 V362 H0 V30 Z" fill="rgba(20,25,35,0.95)" stroke-top="rgba(255,255,255,0.1)"/>
+        <line x1="160" y1="10" x2="215" y2="10" stroke="#555" stroke-width="4" stroke-linecap="round"/>
+        
+        <!-- Artist Info -->
+        <g transform="translate(20, 40)">
+            <circle cx="25" cy="25" r="25" fill="#BC13FE"/>
+            <text x="60" y="20" fill="#fff" font-size="18" font-weight="bold">Neon_Artist</text>
+            <text x="60" y="40" fill="#888" font-size="12">@neon_dreams • 45k Followers</text>
+            
+            <rect x="260" y="10" width="75" height="30" rx="15" fill="#fff"/>
+            <text x="297.5" y="29" text-anchor="middle" fill="#000" font-weight="bold" font-size="12">Follow</text>
+        </g>
+        
+        <!-- Title & Desc -->
+        <g transform="translate(20, 110)">
+            <text x="0" y="0" fill="#fff" font-size="20" font-weight="bold">Cyber Angel V2 - Final Render</text>
+            <text x="0" y="25" fill="#ccc" font-size="14">Spent 40 hours on the lighting alone. Hope you like it!</text>
+            
+            <!-- Tags -->
+            <g transform="translate(0, 45)">
+                <rect width="60" height="24" rx="12" fill="#333"/>
+                <text x="30" y="16" text-anchor="middle" fill="#aaa" font-size="10">#Cyberpunk</text>
+                
+                <rect x="70" y="0" width="50" height="24" rx="12" fill="#333"/>
+                <text x="95" y="16" text-anchor="middle" fill="#aaa" font-size="10">#Art</text>
+                
+                <rect x="130" y="0" width="50" height="24" rx="12" fill="#333"/>
+                <text x="155" y="16" text-anchor="middle" fill="#aaa" font-size="10">#OC</text>
+            </g>
+        </g>
+        
+        <!-- Action Bar -->
+        <g transform="translate(20, 200)">
+            <rect width="335" height="60" rx="12" fill="rgba(255,255,255,0.05)"/>
+            
+            <!-- Like -->
+            <g transform="translate(40, 30)">
+                <text x="0" y="5" text-anchor="middle" fill="#FF4444" font-size="18">♥</text>
+                <text x="25" y="5" fill="#fff" font-size="14">12.5k</text>
+            </g>
+            
+            <!-- Comment -->
+            <g transform="translate(130, 30)">
+                <text x="0" y="5" text-anchor="middle" fill="#fff" font-size="18">💬</text>
+                <text x="25" y="5" fill="#fff" font-size="14">342</text>
+            </g>
+            
+            <!-- Save -->
+            <g transform="translate(220, 30)">
+                <text x="0" y="5" text-anchor="middle" fill="#fff" font-size="18">⬇</text>
+                <text x="25" y="5" fill="#fff" font-size="14">Save</text>
+            </g>
+        </g>
+        
+        <!-- More Like This -->
+        <g transform="translate(20, 290)">
+            <text x="0" y="0" fill="#fff" font-weight="bold">More like this</text>
+            <g transform="translate(0, 20)">
+                <rect width="100" height="100" rx="8" fill="#222"/>
+                <rect x="110" width="100" height="100" rx="8" fill="#222"/>
+                <rect x="220" width="100" height="100" rx="8" fill="#222"/>
+            </g>
+        </g>
+    </g>
+
+    <defs>
+        <linearGradient id="bg-gradient" x1="187.5" y1="0" x2="187.5" y2="812" gradientUnits="userSpaceOnUse">
+            <stop stop-color="#050510"/>
+            <stop offset="1" stop-color="#020205"/>
+        </linearGradient>
+        <linearGradient id="art-grad" x1="0" y1="0" x2="375" y2="500" gradientUnits="userSpaceOnUse">
+            <stop stop-color="#BC13FE"/>
+            <stop offset="1" stop-color="#000"/>
+        </linearGradient>
+        <linearGradient id="circle-grad" x1="0" y1="0" x2="1" y2="1">
+            <stop stop-color="#00F3FF"/>
+            <stop offset="1" stop-color="#BC13FE"/>
+        </linearGradient>
+        <linearGradient id="fade-up" x1="187.5" y1="300" x2="187.5" y2="500" gradientUnits="userSpaceOnUse">
+            <stop stop-color="#050510" stop-opacity="0"/>
+            <stop offset="1" stop-color="#050510"/>
+        </linearGradient>
+    </defs>
+</svg>

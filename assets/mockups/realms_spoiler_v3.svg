@@ -1,0 +1,123 @@
+<svg width="375" height="812" viewBox="0 0 375 812" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <!-- Background -->
+    <rect width="375" height="812" fill="#050510"/>
+    <rect width="375" height="812" fill="url(#bg-gradient)"/>
+    <path d="M0 0H375V812H0V0Z" fill="url(#hex-pattern)" opacity="0.05"/>
+
+    <!-- Header -->
+    <g transform="translate(20, 20)">
+        <text x="0" y="20" fill="#00F3FF" font-family="sans-serif" font-weight="bold" font-size="18">>> 领域 // REALMS</text>
+    </g>
+
+    <!-- Active Spoiler Card (Expanded) -->
+    <g transform="translate(10, 80)">
+        <!-- Outer Glow -->
+        <rect x="-5" y="-5" width="365" height="410" rx="15" fill="url(#danger-glow)" opacity="0.3"/>
+        
+        <!-- Main Card Body -->
+        <rect width="355" height="400" rx="12" fill="#111" stroke="#FF4444" stroke-width="1"/>
+        
+        <!-- Card Header -->
+        <g transform="translate(20, 20)">
+            <circle cx="15" cy="15" r="15" fill="#444"/>
+            <text x="40" y="12" fill="#fff" font-weight="bold">Anime_God_42</text>
+            <text x="40" y="25" fill="#888" font-size="10">2 mins ago</text>
+            
+            <!-- Decrypted Badge -->
+            <g transform="translate(230, 0)">
+                <rect width="80" height="24" rx="4" fill="rgba(255,68,68,0.1)" stroke="#FF4444"/>
+                <text x="40" y="16" text-anchor="middle" fill="#FF4444" font-size="10" font-weight="bold">🔓 DECRYPTED</text>
+            </g>
+        </g>
+        
+        <!-- Divider -->
+        <line x1="20" y1="60" x2="335" y2="60" stroke="#333"/>
+        
+        <!-- Content -->
+        <g transform="translate(20, 80)">
+            <text x="0" y="0" fill="#fff" font-size="18" font-weight="bold">Re:Zero S3 E15 Discussion</text>
+            
+            <!-- Text Body -->
+            <g transform="translate(0, 25)">
+                <text x="0" y="0" fill="#ccc" font-size="14">Okay, so about that ending...</text>
+                <text x="0" y="20" fill="#ccc" font-size="14">I did NOT expect Subaru to actually</text>
+                <text x="0" y="40" fill="#ccc" font-size="14">use the [REDACTED] artifact!</text>
+                <text x="0" y="60" fill="#ccc" font-size="14">And the animation quality? Peak.</text>
+            </g>
+            
+            <!-- Revealed Image -->
+            <g transform="translate(0, 80)">
+                <rect width="315" height="160" rx="8" fill="#222"/>
+                <rect width="315" height="160" rx="8" fill="url(#img-pattern)" opacity="0.5"/>
+                <path d="M140 70 L160 90 L180 60" stroke="#555" stroke-width="2" fill="none"/>
+                <text x="157.5" y="140" text-anchor="middle" fill="#555" font-size="10">SPOILER IMAGE REVEALED</text>
+                
+                <!-- Glitch Overlay -->
+                <rect x="0" y="40" width="315" height="2" fill="#FF4444" opacity="0.5"/>
+                <rect x="0" y="120" width="315" height="1" fill="#00F3FF" opacity="0.5"/>
+            </g>
+        </g>
+        
+        <!-- Footer Stats -->
+        <g transform="translate(20, 370)">
+            <text x="0" y="0" fill="#FF4444" font-size="12">🔥 5.2k Heat</text>
+            <text x="80" y="0" fill="#888" font-size="12">💬 128 Comments</text>
+            <text x="260" y="0" fill="#888" font-size="12">Share ↗</text>
+        </g>
+    </g>
+
+    <!-- Comments Preview (Rich) -->
+    <g transform="translate(10, 500)">
+        <text x="10" y="0" fill="#888" font-size="12">LATEST COMMENTS</text>
+        
+        <!-- Comment 1 -->
+        <g transform="translate(0, 20)">
+            <rect width="355" height="60" rx="8" fill="rgba(255,255,255,0.05)"/>
+            <circle cx="30" cy="30" r="12" fill="#333"/>
+            <text x="55" y="25" fill="#00F3FF" font-size="12" font-weight="bold">Rem_Best_Girl</text>
+            <text x="55" y="40" fill="#ccc" font-size="12">Totally agree! The scene was insane.</text>
+        </g>
+        
+        <!-- Comment 2 -->
+        <g transform="translate(0, 90)">
+            <rect width="355" height="60" rx="8" fill="rgba(255,255,255,0.05)"/>
+            <circle cx="30" cy="30" r="12" fill="#333"/>
+            <text x="55" y="25" fill="#BC13FE" font-size="12" font-weight="bold">Emilia_Stan</text>
+            <text x="55" y="40" fill="#ccc" font-size="12">Wait, I missed the artifact detail...</text>
+        </g>
+    </g>
+
+    <!-- Bottom Nav (Glass) -->
+    <g transform="translate(15, 730)">
+        <rect width="345" height="65" rx="32.5" fill="rgba(10,10,20,0.9)" stroke="rgba(255,255,255,0.1)"/>
+        
+        <g transform="translate(35, 32.5)">
+            <text x="0" y="5" text-anchor="middle" fill="#555" font-size="18">⌂</text>
+            <g transform="translate(68, 0)">
+                <circle cx="0" cy="0" r="22" fill="rgba(0,243,255,0.1)"/>
+                <text x="0" y="5" text-anchor="middle" fill="#00F3FF" font-size="18">⌬</text>
+                <circle cx="0" cy="28" r="2" fill="#00F3FF"/>
+            </g>
+            <text x="136" y="5" text-anchor="middle" fill="#555" font-size="18">∞</text>
+            <text x="204" y="5" text-anchor="middle" fill="#555" font-size="18">¥</text>
+            <text x="272" y="5" text-anchor="middle" fill="#555" font-size="18">👤</text>
+        </g>
+    </g>
+
+    <defs>
+        <linearGradient id="bg-gradient" x1="187.5" y1="0" x2="187.5" y2="812" gradientUnits="userSpaceOnUse">
+            <stop stop-color="#050510"/>
+            <stop offset="1" stop-color="#020205"/>
+        </linearGradient>
+        <radialGradient id="danger-glow" cx="187.5" cy="200" r="200" gradientUnits="userSpaceOnUse">
+            <stop stop-color="#FF4444"/>
+            <stop offset="1" stop-color="#FF4444" stop-opacity="0"/>
+        </radialGradient>
+        <pattern id="hex-pattern" x="0" y="0" width="20" height="34" patternUnits="userSpaceOnUse">
+            <path d="M10 0 L20 8.5 V25.5 L10 34 L0 25.5 V8.5 Z" fill="none" stroke="#333" stroke-width="0.5"/>
+        </pattern>
+        <pattern id="img-pattern" x="0" y="0" width="10" height="10" patternUnits="userSpaceOnUse">
+            <circle cx="5" cy="5" r="1" fill="#333"/>
+        </pattern>
+    </defs>
+</svg>

@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Echoes of Isekai | 异界回响</title>
+    <link rel="stylesheet" href="style.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Noto+Sans+SC:wght@300;400;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div class="app-container">
+        <!-- Background Layer -->
+        <div class="bg-layer"></div>
+        <div class="scanline"></div>
+
+        <!-- Loading / Login Screen -->
+        <section id="login-screen" class="screen active">
+            <div class="glitch-wrapper">
+                <h1 class="glitch" data-text="Echoes of Isekai">Echoes of Isekai</h1>
+                <p class="subtitle">连结你的第二人生</p>
+            </div>
+            <div class="login-form">
+                <div class="input-group">
+                    <input type="text" placeholder="Identity Code" value="GUEST_001">
+                    <span class="bar"></span>
+                </div>
+                <button id="link-start-btn" class="cyber-btn">
+                    <span class="btn-text">LINK START</span>
+                    <span class="btn-glitch"></span>
+                </button>
+            </div>
+            <div class="loading-text hidden">
+                <span class="typing">Synchronizing Soul Wavelength...</span>
+            </div>
+        </section>
+
+        <!-- Main Dashboard -->
+        <section id="dashboard-screen" class="screen hidden">
+            <header class="top-bar">
+                <div class="user-status">
+                    <span class="status-dot online"></span>
+                    <span class="username">SilverWolf</span>
+                    <span class="level">Lv.42 传说级</span>
+                </div>
+                <div class="currency">
+                    <span class="mana">💎 8500 玛娜</span>
+                    <span class="ether">💠 320 以太</span>
+                </div>
+            </header>
+
+            <main class="content-area">
+                <!-- View: Avatar (Home) -->
+                <div id="view-dashboard" class="view-section active">
+                    <div class="avatar-container">
+                        <img src="assets/avatar.png" alt="Live2D Avatar" class="live2d-mockup">
+                        <div class="aura-effect"></div>
+                    </div>
+
+                    <!-- Character Sheet (Floating UI) -->
+                    <div class="character-sheet glass-panel">
+                        <h2>// 角色数据</h2>
+                        <div class="stats-grid">
+                            <div class="stat-item">
+                                <label>种族</label>
+                                <span>赛博天使</span>
+                            </div>
+                            <div class="stat-item">
+                                <label>职业</label>
+                                <span>网络骇客</span>
+                            </div>
+                        </div>
+                        <div class="radar-chart-mockup">
+                            <!-- CSS drawn radar chart simplified -->
+                            <div class="radar-poly"></div>
+                            <span class="label top">中二</span>
+                            <span class="label right">肝度</span>
+                            <span class="label bottom">氪度</span>
+                            <span class="label left">厨力</span>
+                        </div>
+                        <div class="tags">
+                            <span class="tag">#原神</span>
+                            <span class="tag">#Cyberpunk</span>
+                            <span class="tag">#EVA</span>
+                            <span class="tag warning">!拒同担</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- View: Realms (Feed) -->
+                <div id="view-realms" class="view-section hidden">
+                    <div class="section-header">
+                        <h2>>> 领域</h2>
+                        <div class="filter-tabs">
+                            <span class="active">全部</span>
+                            <span>粮仓</span>
+                            <span>语C</span>
+                        </div>
+                    </div>
+                    <div class="feed-container">
+                        <!-- Feed Item 1: Spoiler -->
+                        <div class="feed-card spoiler-card">
+                            <div class="spoiler-overlay">
+                                <span class="icon">⚠️</span>
+                                <span>剧透预警 // 点击解密</span>
+                            </div>
+                            <div class="card-content blur-content">
+                                <div class="user-info">
+                                    <span class="u-name">Kira_00</span>
+                                    <span class="time">2分钟前</span>
+                                </div>
+                                <p>OMG! Cyber-Slayer最新一集太疯狂了！当他拿出...</p>
+                                <img src="assets/feed1.jpg" class="feed-img-placeholder" alt="剧透内容">
+                            </div>
+                        </div>
+
+                        <!-- Feed Item 2: Pantry (Art) -->
+                        <div class="feed-card pantry-card">
+                            <div class="card-header">
+                                <span class="badge">同人图</span>
+                                <span class="u-name">Neon_Artist</span>
+                            </div>
+                            <div class="art-showcase">
+                                <div class="art-placeholder"></div>
+                            </div>
+                            <div class="card-actions">
+                                <button class="action-btn">⚡️ 2.4k</button>
+                                <button class="action-btn">💬 45</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- View: Resonance (Matching) -->
+                <div id="view-resonance" class="view-section hidden">
+                    <div class="resonance-core">
+                        <div class="pulse-ring ring-1"></div>
+                        <div class="pulse-ring ring-2"></div>
+                        <div class="pulse-ring ring-3"></div>
+                        <div class="core-icon">∞</div>
+                    </div>
+                    <div class="match-status">
+                        <h3>正在扫描灵魂波长...</h3>
+                        <p>搜索第7扇区的兼容实体中...</p>
+                    </div>
+                    <div class="drift-bottle-btn">
+                        <span>发射信号瓶</span>
+                    </div>
+                    <div class="lbs-btn"
+                        style="margin-top: 15px; font-size: 0.8rem; cursor: pointer; color: var(--text-dim);">
+                        <span>[ 访问活动雷达 ]</span>
+                    </div>
+                </div>
+
+                <!-- View: Marketplace -->
+                <div id="view-market" class="view-section hidden">
+                    <div class="market-grid">
+                        <!-- Item 1 -->
+                        <div class="market-item">
+                            <div class="item-preview gradient-1"></div>
+                            <div class="item-info">
+                                <h4>赛博之翼 V2</h4>
+                                <p class="price">💎 500 玛娜</p>
+                                <button class="buy-btn">获取</button>
+                            </div>
+                        </div>
+                        <!-- Item 2 -->
+                        <div class="market-item">
+                            <div class="item-preview gradient-2"></div>
+                            <div class="item-info">
+                                <h4>霓虹光环</h4>
+                                <p class="price">💠 50 以太</p>
+                                <button class="buy-btn">获取</button>
+                            </div>
+                        </div>
+                        <!-- Item 3 -->
+                        <div class="market-item">
+                            <div class="item-preview gradient-3"></div>
+                            <div class="item-info">
+                                <h4>约稿位</h4>
+                                <p class="price">开放中</p>
+                                <button class="buy-btn">联系</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- View: Roleplay Chat -->
+                <div id="view-chat" class="view-section hidden">
+                    <div class="chat-header">
+                        <div class="partner-info">
+                            <div class="status-dot online"></div>
+                            <span>Dark_Flame_Master</span>
+                        </div>
+                        <button class="close-chat-btn">✕</button>
+                    </div>
+                    <div class="chat-messages" id="chat-messages">
+                        <!-- Messages will be injected here -->
+                        <div class="message msg-left">
+                            <div class="msg-content">
+                                <span class="msg-sender">Dark_Flame_Master</span>
+                                <p>封印正在松动... 你是那个人吗？</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="chat-input-area">
+                        <button id="dice-btn" class="tool-btn" title="投掷 D100">🎲</button>
+                        <input type="text" id="chat-input" placeholder="输入消息... (*动作* 用于语C)">
+                        <button id="send-btn" class="send-btn">发送</button>
+                    </div>
+                </div>
+
+                <!-- View: Profile & Wallet -->
+                <div id="view-profile" class="view-section hidden">
+                    <div class="profile-header">
+                        <div class="profile-avatar">
+                            <img src="assets/avatar.png" alt="Profile">
+                        </div>
+                        <div class="profile-info">
+                            <h2>SilverWolf</h2>
+                            <span class="level-badge">Lv.42 传说级</span>
+                            <p class="bio">"现实不过是个垃圾游戏。"</p>
+                        </div>
+                    </div>
+
+                    <div class="wallet-card">
+                        <div class="wallet-balance">
+                            <div class="currency-row">
+                                <span>💎 玛娜</span>
+                                <span class="amount">8,500</span>
+                            </div>
+                            <div class="currency-row">
+                                <span>💠 以太</span>
+                                <span class="amount">320</span>
+                            </div>
+                        </div>
+                        <button class="top-up-btn">充值</button>
+                    </div>
+
+                    <div class="badges-section">
+                        <h3>// 成就</h3>
+                        <div class="badges-grid">
+                            <div class="badge-item" title="连续登录">
+                                <div class="badge-icon">🕒</div>
+                                <span>肝帝</span>
+                            </div>
+                            <div class="badge-item" title="内容创作者">
+                                <div class="badge-icon">🎨</div>
+                                <span>创作者</span>
+                            </div>
+                            <div class="badge-item locked" title="未解锁">
+                                <div class="badge-icon">🔒</div>
+                                <span>???</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="settings-section">
+                        <h3>// 系统设置</h3>
+                        <div class="setting-row">
+                            <span>CP 隔离协议</span>
+                            <label class="switch">
+                                <input type="checkbox" checked>
+                                <span class="slider round"></span>
+                            </label>
+                        </div>
+                        <div class="setting-row">
+                            <span>隐身模式</span>
+                            <label class="switch">
+                                <input type="checkbox">
+                                <span class="slider round"></span>
+                            </label>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- View: LBS / Event -->
+                <div id="view-lbs" class="view-section hidden">
+                    <div class="radar-container">
+                        <div class="radar-scan"></div>
+                        <div class="radar-blip" style="top: 30%; left: 40%;"></div>
+                        <div class="radar-blip" style="top: 70%; left: 60%;"></div>
+                        <div class="radar-center">你</div>
+                    </div>
+                    <div class="event-list">
+                        <h3>// 附近活动</h3>
+                        <div class="event-card">
+                            <div class="event-date">
+                                <span class="month">11月</span>
+                                <span class="day">25</span>
+                            </div>
+                            <div class="event-details">
+                                <h4>霓虹城漫展</h4>
+                                <p>📍 会展中心，第4扇区</p>
+                                <span class="tag">官方</span>
+                            </div>
+                        </div>
+                        <div class="event-card">
+                            <div class="event-date">
+                                <span class="month">12月</span>
+                                <span class="day">02</span>
+                            </div>
+                            <div class="event-details">
+                                <h4>异世界面基会</h4>
+                                <p>📍 "虚空" 网咖</p>
+                                <span class="tag">社区</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </main>
+
+            <nav class="bottom-nav">
+                <button class="nav-item active" data-target="dashboard">
+                    <span class="icon">⌂</span>
+                    <span class="label">降临</span>
+                </button>
+                <button class="nav-item" data-target="realms">
+                    <span class="icon">⌬</span>
+                    <span class="label">位面</span>
+                </button>
+                <button class="nav-item" data-target="resonance">
+                    <span class="icon">∞</span>
+                    <span class="label">共鸣</span>
+                </button>
+                <button class="nav-item" data-target="market">
+                    <span class="icon">¥</span>
+                    <span class="label">集市</span>
+                </button>
+            </nav>
+        </section>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>

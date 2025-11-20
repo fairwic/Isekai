@@ -1,0 +1,99 @@
+<svg width="375" height="812" viewBox="0 0 375 812" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <!-- Background -->
+    <rect width="375" height="812" fill="#050510"/>
+    <rect width="375" height="812" fill="url(#bg-gradient)"/>
+
+    <!-- Radar -->
+    <g transform="translate(62.5, 50)">
+        <circle cx="125" cy="125" r="125" fill="url(#radar-grad)" stroke="#00F3FF" stroke-width="2"/>
+        <circle cx="125" cy="125" r="5" fill="#fff"/>
+        <!-- Blips -->
+        <circle cx="180" cy="80" r="4" fill="#BC13FE"/>
+        <circle cx="80" cy="180" r="4" fill="#BC13FE"/>
+        <!-- Scan Line -->
+        <path d="M125 125 L250 125 A125 125 0 0 0 125 0 Z" fill="#00F3FF" opacity="0.2"/>
+    </g>
+
+    <!-- Event List -->
+    <g transform="translate(20, 350)">
+        <text x="0" y="0" fill="#A0A0C0" font-size="12" letter-spacing="1">// 附近活动</text>
+        <line x1="0" y1="10" x2="335" y2="10" stroke="rgba(255,255,255,0.1)"/>
+        
+        <!-- Event 1 -->
+        <g transform="translate(0, 30)">
+            <rect width="335" height="80" rx="8" fill="rgba(255,255,255,0.05)"/>
+            <rect width="4" height="80" rx="2" fill="#00F3FF"/>
+            
+            <!-- Date -->
+            <text x="30" y="30" fill="#00F3FF" font-size="10">11月</text>
+            <text x="30" y="55" fill="#fff" font-size="20" font-weight="bold">25</text>
+            <line x1="60" y1="10" x2="60" y2="70" stroke="rgba(255,255,255,0.1)"/>
+            
+            <!-- Details -->
+            <text x="75" y="30" fill="#fff" font-weight="bold">霓虹城漫展</text>
+            <text x="75" y="50" fill="#A0A0C0" font-size="10">📍 会展中心，第4扇区</text>
+            <rect x="75" y="60" width="40" height="14" rx="2" fill="rgba(188,19,254,0.2)"/>
+            <text x="95" y="70" text-anchor="middle" fill="#BC13FE" font-size="8">官方</text>
+        </g>
+
+        <!-- Event 2 -->
+        <g transform="translate(0, 120)">
+            <rect width="335" height="80" rx="8" fill="rgba(255,255,255,0.05)"/>
+            <rect width="4" height="80" rx="2" fill="#00F3FF"/>
+            
+            <!-- Date -->
+            <text x="30" y="30" fill="#00F3FF" font-size="10">12月</text>
+            <text x="30" y="55" fill="#fff" font-size="20" font-weight="bold">02</text>
+            <line x1="60" y1="10" x2="60" y2="70" stroke="rgba(255,255,255,0.1)"/>
+            
+            <!-- Details -->
+            <text x="75" y="30" fill="#fff" font-weight="bold">异世界面基会</text>
+            <text x="75" y="50" fill="#A0A0C0" font-size="10">📍 "虚空" 网咖</text>
+            <rect x="75" y="60" width="50" height="14" rx="2" fill="rgba(188,19,254,0.2)"/>
+            <text x="100" y="70" text-anchor="middle" fill="#BC13FE" font-size="8">社区</text>
+        </g>
+    </g>
+
+    <!-- Bottom Nav -->
+    <g transform="translate(0, 732)">
+        <path d="M0 20C0 9 9 0 20 0H355C366 0 375 9 375 20V80H0V20Z" fill="rgba(20,20,40,0.9)"/>
+        <line x1="0" y1="0" x2="375" y2="0" stroke="rgba(255,255,255,0.1)"/>
+        
+        <!-- Nav Items with Labels -->
+        <g transform="translate(35, 15)">
+            <text x="20" y="25" text-anchor="middle" fill="#555" font-size="20">⌂</text>
+            <text x="20" y="45" text-anchor="middle" fill="#555" font-size="8">主页</text>
+        </g>
+        
+        <g transform="translate(108, 15)">
+            <text x="20" y="25" text-anchor="middle" fill="#555" font-size="20">⌬</text>
+            <text x="20" y="45" text-anchor="middle" fill="#555" font-size="8">领域</text>
+        </g>
+        
+        <g transform="translate(181, 15)">
+            <text x="20" y="25" text-anchor="middle" fill="#555" font-size="20">∞</text>
+            <text x="20" y="45" text-anchor="middle" fill="#555" font-size="8">共鸣</text>
+        </g>
+        
+        <g transform="translate(254, 15)">
+            <text x="20" y="25" text-anchor="middle" fill="#555" font-size="20">¥</text>
+            <text x="20" y="45" text-anchor="middle" fill="#555" font-size="8">交易</text>
+        </g>
+        
+        <g transform="translate(327, 15)">
+            <text x="10" y="25" text-anchor="middle" fill="#555" font-size="20">👤</text>
+            <text x="10" y="45" text-anchor="middle" fill="#555" font-size="8">档案</text>
+        </g>
+    </g>
+
+    <defs>
+        <linearGradient id="bg-gradient" x1="187.5" y1="0" x2="187.5" y2="812" gradientUnits="userSpaceOnUse">
+            <stop stop-color="#050510"/>
+            <stop offset="1" stop-color="#0A0A20"/>
+        </linearGradient>
+        <radialGradient id="radar-grad" cx="125" cy="125" r="125" gradientUnits="userSpaceOnUse">
+            <stop stop-color="rgba(0, 243, 255, 0.1)"/>
+            <stop offset="1" stop-color="rgba(0, 0, 0, 0.8)"/>
+        </radialGradient>
+    </defs>
+</svg>
